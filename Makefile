@@ -2,11 +2,17 @@
 # updating submodules, and pushing the changes to remote
 PARENT_REPO = https://github.com/supratikchatterjee16/academia-frontend.git
 
+.PHONY: commit deploy
+
 commit:
 	git status
-	@echo "\n\n\033[1mEnter a commit message for changes(description of changes done):\033[0m"; \
-	read msg; \
-	@echo "\n\n"; \
+	@if [ -n "$(MSG)" ]; then \
+		msg="$(MSG)"; \
+	else \
+		printf "\n\n\033[1mEnter a commit message for changes (description of changes done):\033[0m\n"; \
+		read msg; \
+		printf "\n\n"; \
+	fi; \
 	git add .; \
 	git commit -m "$$msg"; \
 	git push origin master
