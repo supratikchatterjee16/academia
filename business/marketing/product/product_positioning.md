@@ -1,3 +1,8 @@
+---
+title: Product Positioning
+description: 100 key points and strategies for effectively positioning products in the market to differentiate from competitors and attract target audiences.
+---
+
 # 100 key points to positioning a product
 
 1. Target Audience: Clearly define and understand your target audience's needs, preferences, and behaviors.

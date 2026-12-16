@@ -1,3 +1,8 @@
+---
+title: "Pip - Python Package Manager"
+description: "**pip** (short for *“Pip Installs Packages”*) is the **default package installer for Python**. It allows developers to **install, upgrade, and manage Python packages** from the [Py..."
+---
+
 # Pip - Python Package Manager
 
 **pip** (short for *“Pip Installs Packages”*) is the **default package installer for Python**. It allows developers to **install, upgrade, and manage Python packages** from the [Python Package Index (PyPI)](https://pypi.org). pip is to Python what **Maven is to Java**: it standardizes package management, dependency handling, and reproducibility across projects.

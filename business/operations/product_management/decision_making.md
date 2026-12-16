@@ -1,3 +1,8 @@
+---
+title: Decision Making
+description: Guide to decision-making principles and frameworks for selecting optimal choices from available options to achieve specific objectives.
+---
+
 # Decision Making
 
 The process of selecting a choice from a range of possible options , with the goal of achieving a very specific objective.

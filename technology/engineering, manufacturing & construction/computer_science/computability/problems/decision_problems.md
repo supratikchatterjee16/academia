@@ -1,3 +1,8 @@
+---
+title: "Decision Problems - Common Algorithms"
+description: "**Decision algorithms** are algorithms that solve **decision problems** — problems with **yes/no** answers. These are core to computer science, especially in **complexity theory**,..."
+---
+
 # Decision Problems - Common Algorithms
 
 **Decision algorithms** are algorithms that solve **decision problems** — problems with **yes/no** answers. These are core to computer science, especially in **complexity theory**, **formal languages**, **logic**, and **computational geometry**.

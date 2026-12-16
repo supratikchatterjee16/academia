@@ -1,3 +1,10 @@
+---
+title: "Index"
+description: "Overview of Index and its key concepts and applications."
+---
+
+
+
 ### **Economic Sustainability – In Brief**
 
 **Economic sustainability** refers to the ability of an economy to support **long-term economic growth** without negatively impacting social, environmental, or cultural aspects of the community. It means managing resources in a way that ensures **economic prosperity for present and future generations**.

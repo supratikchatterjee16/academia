@@ -1,3 +1,9 @@
+---
+title: "Monte Carlo"
+description: "Used for risk analysis, through simulations of different probabilistic outcomes, within a pre-calculated tolerance limit, for the required metrics.
+Monte Carlo simulation can be us..."
+---
+
 # Monte Carlo
 
 Used for risk analysis, through simulations of different probabilistic outcomes, within a pre-calculated tolerance limit, for the required metrics.

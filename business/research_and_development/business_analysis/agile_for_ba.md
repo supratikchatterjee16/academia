@@ -1,3 +1,12 @@
+---
+title: "Agile Methods for Business Analysis"
+description: "The following methods are discussed here:
+
+- Walk the wall: For stakeholder alignment
+- INVEST model: Define concise user stories
+- Last Responsible Moment: Decision making princip..."
+---
+
 # Agile Methods for Business Analysis
 
 The following methods are discussed here:

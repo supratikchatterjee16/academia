@@ -1,3 +1,8 @@
+---
+title: Agribusiness
+description: Comprehensive guide to agribusiness activities, value chain management, and the integration of farm and non-farm agricultural operations.
+---
+
 # Agribusiness
 
 Agribusiness refers to the business activities that are involved in the production, processing, and distribution of agricultural products. It encompasses a wide range of activities along the agricultural value chain, from the cultivation of crops and raising of livestock to the marketing and selling of agricultural products. Agribusiness is a comprehensive term that includes both farm and non-farm activities associated with agriculture.

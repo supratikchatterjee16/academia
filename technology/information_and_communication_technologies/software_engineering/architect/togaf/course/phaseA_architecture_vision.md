@@ -1,3 +1,11 @@
+---
+title: "Phase A: Architecture Vision"
+description: "This is the phase that creates the Archtiecture Vision and establishes the Architecture Project.
+
+- Initial phase of the Architecture Development Cycle
+- Defining the scope(problem..."
+---
+
 # Phase A: Architecture Vision
 
 This is the phase that creates the Archtiecture Vision and establishes the Architecture Project.

@@ -1,3 +1,8 @@
+---
+title: "containerd"
+description: "**containerd** is an industry-standard container runtime that manages the complete container lifecycle on a host system. It is designed to provide core functionalities for running ..."
+---
+
 # containerd
 
 **containerd** is an industry-standard container runtime that manages the complete container lifecycle on a host system. It is designed to provide core functionalities for running and managing containers, such as image management, container execution, and storage and network interfaces, without including higher-level orchestration features. It is widely used as the runtime behind platforms like **Docker** and **Kubernetes**.

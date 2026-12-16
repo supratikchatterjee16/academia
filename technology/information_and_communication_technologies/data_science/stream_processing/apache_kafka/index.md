@@ -1,3 +1,10 @@
+---
+title: "Apache Kafka"
+description: "Apache Kafka is a platform to build real time streaming applications. Kafka was created by engineers at LinkedIn to meet demands of processing events as they occur.
+
+- Kafka is a p..."
+---
+
 # Apache Kafka
 
 Apache Kafka is a platform to build real time streaming applications. Kafka was created by engineers at LinkedIn to meet demands of processing events as they occur.

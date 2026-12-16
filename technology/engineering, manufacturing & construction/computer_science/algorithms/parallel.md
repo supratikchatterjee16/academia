@@ -1,3 +1,10 @@
+---
+title: "Parallel Algorithms"
+description: "A **parallel algorithm** is an algorithm that splits a problem into **independent subtasks** that can be **executed simultaneously**, typically on multiple processors or cores.
+
+##..."
+---
+
 # Parallel Algorithms
 
 A **parallel algorithm** is an algorithm that splits a problem into **independent subtasks** that can be **executed simultaneously**, typically on multiple processors or cores.

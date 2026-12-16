@@ -1,3 +1,21 @@
+---
+title: "Investing for Salaried Employees"
+description: "What to focus on?
+
+1. Index Investing
+2. Purchasing Bonds
+3. List of stocks
+4. Stock Investment Plan
+5. Compound Annual Growth Rate(CAGR)
+
+## Basics
+
+### Risk
+
+FD < Bonds < Equity
+..."
+---
+
 # Investing for Salaried Employees
 
 What to focus on?

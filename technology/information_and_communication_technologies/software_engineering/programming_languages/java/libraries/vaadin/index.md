@@ -1,3 +1,8 @@
+---
+title: "Vaadin"
+description: "**Vaadin** is an open-source platform for building **modern web applications in Java**. Unlike traditional Java web frameworks (like JSF, Struts, or Spring MVC), Vaadin focuses on ..."
+---
+
 # Vaadin
 
 **Vaadin** is an open-source platform for building **modern web applications in Java**. Unlike traditional Java web frameworks (like JSF, Struts, or Spring MVC), Vaadin focuses on developer productivity by providing:

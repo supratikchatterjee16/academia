@@ -1,3 +1,10 @@
+---
+title: "Dynatrace"
+description: "Dynatrace is a platform that delivers analytics and automation for unified observability and security.
+
+- Answers and intelligent automation — Dynatrace uses causal AI to automate ..."
+---
+
 # Dynatrace
 
 Dynatrace is a platform that delivers analytics and automation for unified observability and security.

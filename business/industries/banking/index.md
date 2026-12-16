@@ -1,3 +1,8 @@
+---
+title: Banking
+description: Comprehensive guide to banking fundamentals, types of banks, financial services, and regulatory frameworks.
+---
+
 # Banking
 
 What Is a Bank?

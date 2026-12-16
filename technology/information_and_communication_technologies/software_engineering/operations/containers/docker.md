@@ -1,3 +1,10 @@
+---
+title: "Docker"
+description: "**Docker** is an **open-source container platform** that allows developers and operators to build, ship, and run applications inside **lightweight, portable containers**.
+
+* Contai..."
+---
+
 # Docker
 
 **Docker** is an **open-source container platform** that allows developers and operators to build, ship, and run applications inside **lightweight, portable containers**.

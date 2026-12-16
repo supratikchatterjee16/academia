@@ -1,3 +1,8 @@
+---
+title: "Relational Database Management System"
+description: "A **Relational Database Management System (RDBMS)** stores data in tables (rows & columns) and manages relationships between them using keys. RDBMSs expose a declarative query lang..."
+---
+
 
 # Relational Database Management System
 

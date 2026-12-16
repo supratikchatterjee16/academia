@@ -1,3 +1,11 @@
+---
+title: "Neural Networks"
+description: "Neural networks are used classification problems.
+To solve problems using Deep learning, the problem has to be turned into a classification problem.
+
+Old classifier was the percept..."
+---
+
 # Neural Networks
 
 Neural networks are used classification problems.

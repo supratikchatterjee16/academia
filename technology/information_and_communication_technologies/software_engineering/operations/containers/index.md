@@ -1,3 +1,8 @@
+---
+title: "Containers"
+description: "A **container** is a lightweight, standalone, and executable unit of software that packages **an application and all of its dependencies** (libraries, configuration, runtime, syste..."
+---
+
 # Containers
 
 A **container** is a lightweight, standalone, and executable unit of software that packages **an application and all of its dependencies** (libraries, configuration, runtime, system tools) so it can run consistently across different environments.

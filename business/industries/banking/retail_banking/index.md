@@ -1,3 +1,8 @@
+---
+title: Retail Banking
+description: Guide to retail banking services, income sources, and customer-facing financial products and services.
+---
+
 ## Sources of income
 
 1. Loans. Difference between interest paid and gained is spread or margin

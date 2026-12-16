@@ -1,3 +1,12 @@
+---
+title: "Problem Definition"
+description: "The first step in data science is to have a clear and concise problem definition to scope the task at hand.
+
+The following table is a suggested framework to be used for the same:
+
+..."
+---
+
 # Problem Definition
 
 The first step in data science is to have a clear and concise problem definition to scope the task at hand.

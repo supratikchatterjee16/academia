@@ -1,3 +1,10 @@
+---
+title: "NGINX"
+description: "**NGINX** (pronounced *“engine-x”*) is an open-source, high-performance web server that also functions as a **reverse proxy**, **load balancer**, and **HTTP cache**.
+
+It’s widely u..."
+---
+
 # NGINX
 
 **NGINX** (pronounced *“engine-x”*) is an open-source, high-performance web server that also functions as a **reverse proxy**, **load balancer**, and **HTTP cache**.

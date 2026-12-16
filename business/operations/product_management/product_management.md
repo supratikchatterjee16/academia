@@ -1,3 +1,8 @@
+---
+title: Product Management
+description: Comprehensive guide to product management covering design, development, testing, release, and all aspects of managing products effectively.
+---
+
 # Product Management
 
 Understanding how to manage all aspects of a product is Product Management

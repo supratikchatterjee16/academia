@@ -1,3 +1,8 @@
+---
+title: "Recursion Algorithms"
+description: "A recursion algorithm is an algorithm that solves a problem by calling itself with a smaller or simpler version of the original problem. This process continues until it reaches a b..."
+---
+
 # Recursion Algorithms
 
 A recursion algorithm is an algorithm that solves a problem by calling itself with a smaller or simpler version of the original problem. This process continues until it reaches a base case — a condition that stops the recursion.

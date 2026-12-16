@@ -1,3 +1,11 @@
+---
+title: "Cargo - Rust package Manager"
+description: "* **Cargo** is the **package manager and build system** for the Rust programming language.
+* It handles:
+
+  * **Dependency management** (downloading & compiling Rust crates from [c..."
+---
+
 # Cargo - Rust package Manager
 
 * **Cargo** is the **package manager and build system** for the Rust programming language.

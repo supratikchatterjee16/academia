@@ -1,3 +1,10 @@
+---
+title: "Spring JPA / Spring Data JPA"
+description: "> **Scope:** A structured reference for Jakarta Persistence (JPA), Spring Data JPA, Spring transactions, and commonly encountered Hibernate extensions.
+>
+> **Modern package note:**..."
+---
+
 # Spring JPA / Spring Data JPA
 
 > **Scope:** A structured reference for Jakarta Persistence (JPA), Spring Data JPA, Spring transactions, and commonly encountered Hibernate extensions.
@@ -2398,12 +2405,14 @@ Prefer deliberate fetching.
 
 Instead of:
 
-```textEAGER everything
+```text
+EAGER everything
 ```
 
 use:
 
-```textSpecific query
+```text
+Specific query
      |
      +-- fetch join
      +-- EntityGraph

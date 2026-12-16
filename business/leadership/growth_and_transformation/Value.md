@@ -1,3 +1,10 @@
+---
+title: "Value"
+description: "Overview of Value and its key concepts and applications."
+---
+
+
+
  # Value Theme Overview
  
 The following are the subparts of value : 

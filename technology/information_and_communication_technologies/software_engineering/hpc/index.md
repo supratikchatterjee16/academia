@@ -1,3 +1,12 @@
+---
+title: "High Powered Computing"
+description: "This is the set of processes involved in accelerating computation processes, through distribution and parallelization of the kernels.
+
+NVIDIA is a major player in this market.
+
+## ..."
+---
+
 # High Powered Computing
 
 This is the set of processes involved in accelerating computation processes, through distribution and parallelization of the kernels.

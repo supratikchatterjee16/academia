@@ -1,3 +1,14 @@
+---
+title: "Enterprise Architecture Planning & Implementation"
+description: "This has 8 phases that are done in a circular method. But it starts from the preliminary phase.
+
+The 8 phases are :
+
+1. Architecture Vision
+2. Business Architecture
+3. Information ..."
+---
+
 # Enterprise Architecture Planning & Implementation
 
 This has 8 phases that are done in a circular method. But it starts from the preliminary phase.

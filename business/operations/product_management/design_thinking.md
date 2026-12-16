@@ -1,3 +1,8 @@
+---
+title: Design Thinking
+description: Comprehensive guide to design thinking methodology, collaborative innovation processes, and human-centered problem-solving approaches.
+---
+
 # Design Thinking
 
 It is a process that allows a group of individuals to harness the concept around a project in order for it to be realized.

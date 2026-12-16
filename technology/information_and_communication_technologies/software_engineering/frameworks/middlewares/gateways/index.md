@@ -1,3 +1,8 @@
+---
+title: "Gateway Middlewares"
+description: "In software engineering, **gateway middleware** refers to middleware components that act as an **entry point** (or "gateway") between clients and backend services, managing and con..."
+---
+
 # Gateway Middlewares
 
 In software engineering, **gateway middleware** refers to middleware components that act as an **entry point** (or "gateway") between clients and backend services, managing and controlling communication.

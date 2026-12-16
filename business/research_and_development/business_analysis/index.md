@@ -1,3 +1,12 @@
+---
+title: "Business Analysis"
+description: "**Business Analysis** is the practice of **identifying business needs**, analyzing problems, and proposing solutions that **create value**.
+
+It focuses on:
+
+* Understanding busines..."
+---
+
 # Business Analysis
 
 **Business Analysis** is the practice of **identifying business needs**, analyzing problems, and proposing solutions that **create value**.

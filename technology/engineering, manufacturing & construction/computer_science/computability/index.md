@@ -1,3 +1,11 @@
+---
+title: "Theory of Computation"
+description: "The Theory of Computation is the study of the mathematical foundations of computing. It asks three core questions:
+
+1. What can computers compute? → Computability Theory
+2. How eff..."
+---
+
 # Theory of Computation
 
 The Theory of Computation is the study of the mathematical foundations of computing. It asks three core questions:

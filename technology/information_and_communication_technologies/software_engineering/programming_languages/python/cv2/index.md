@@ -1,3 +1,12 @@
+---
+title: "OpenCV (`cv2`)"
+description: "## 1. Overview
+
+**OpenCV (Open Source Computer Vision Library)** is an open-source computer-vision and machine-learning library exposed to Python through the `cv2` module.
+
+It prov..."
+---
+
 # OpenCV (`cv2`)
 
 ## 1. Overview

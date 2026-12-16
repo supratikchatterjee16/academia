@@ -1,3 +1,14 @@
+---
+title: "Radio Detection and Ranging"
+description: "RADAR is a method of using a radio to detect and find the distance to objects.
+## Types
+
+1. Pulse based RADAR
+    - requires high power
+    - required for ranging
+2. Continuous Wav..."
+---
+
 # Radio Detection and Ranging
 
 RADAR is a method of using a radio to detect and find the distance to objects.

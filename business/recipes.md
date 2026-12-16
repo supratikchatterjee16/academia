@@ -1,3 +1,14 @@
+---
+title: "Recipes"
+description: "This is a collection of cocktails made to be used with ingredients available in India.
+
+## **The Highland Velvet** (Hero Cocktail)
+
+### Style
+
+A chilled, creamy, dessert-inspired w..."
+---
+
 # Recipes
 
 This is a collection of cocktails made to be used with ingredients available in India.

@@ -1,3 +1,8 @@
+---
+title: "Probability"
+description: "The prediction of a certain outcome to occur, is known as the probability or the likelihood of that event. Probability is the quality or state of being probable, the extent to whic..."
+---
+
 # Probability
 
 The prediction of a certain outcome to occur, is known as the probability or the likelihood of that event. Probability is the quality or state of being probable, the extent to which something is likely to happen or be the case.

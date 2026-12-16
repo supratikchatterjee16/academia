@@ -1,3 +1,8 @@
+---
+title: DevOps
+description: Guide to DevOps methodologies, integrating development and operations for efficient software delivery and continuous improvement.
+---
+
 # DevOps
 
 DevOps is a method for organizations to support software requirements via a process of operations and development.

@@ -1,3 +1,8 @@
+---
+title: "Monitoring"
+description: "Monitoring is a continuous function that uses the systematic collection of data on specified indicators to provide management and the main stakeholders of a project with an indicat..."
+---
+
 # Monitoring
 
 Monitoring is a continuous function that uses the systematic collection of data on specified indicators to provide management and the main stakeholders of a project with an indication of the extent of progress and achievement of objectives, and progress in the use of allocated funds.[Refer](https://emm.iom.int/handbooks/stage-7-policy-monitoring-and-evaluation/what-monitoring)

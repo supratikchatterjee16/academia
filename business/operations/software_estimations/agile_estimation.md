@@ -1,3 +1,8 @@
+---
+title: Agile Estimation
+description: Guide to agile estimation techniques, relative sizing, and planning poker for accurate software project estimation.
+---
+
 # Agile Estimation
 
 Characteristics :

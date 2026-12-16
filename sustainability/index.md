@@ -1,3 +1,8 @@
+---
+title: Sustainability
+description: Guide to sustainable practices covering environmental, social, and economic dimensions with practical applications in agriculture, energy, urban planning, and supply chains.
+---
+
 # Sustainability
 
 **Sustainability** refers to the ability to meet current needs **without compromising the ability of future generations** to meet their own needs. It's a guiding principle for balancing environmental, social, and economic concerns over the long term.

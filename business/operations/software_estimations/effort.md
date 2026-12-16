@@ -1,3 +1,8 @@
+---
+title: Effort Estimation
+description: Comprehensive guide to effort estimation techniques including parametric, analogy, and expert judgment methods for software projects.
+---
+
 # Effort Estimation
 
 ## Types

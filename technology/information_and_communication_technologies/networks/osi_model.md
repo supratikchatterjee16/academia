@@ -1,3 +1,8 @@
+---
+title: "OSI Model"
+description: "The **OSI Model (Open Systems Interconnection Model)** is a conceptual framework used to understand and standardize how different networking protocols interact in a network communi..."
+---
+
 # OSI Model
 
 The **OSI Model (Open Systems Interconnection Model)** is a conceptual framework used to understand and standardize how different networking protocols interact in a network communication system. It divides network communication into **seven distinct layers**, each with specific responsibilities.

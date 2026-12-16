@@ -1,3 +1,19 @@
+---
+title: "Software Security"
+description: "1. GDPR
+2. PCI DSS
+3. HIPAA
+
+Certification body :
+
+1. FedRAMP certified Infrastructure(USA)
+
+OWASP - open web app security project  
+WAF - Web Application Firewall plug-in.  
+
+OWAS..."
+---
+
 # Software Security
 
 1. GDPR

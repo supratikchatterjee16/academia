@@ -1,3 +1,13 @@
+---
+title: "Topics an Papers of interest"
+description: "## Aim
+
+Primary topic of interest is creativity in computers.
+
+The topic is a mix of concepts spreading over the topics of
+fuzzy logic, neural networks, knowledge management, data ..."
+---
+
 # Topics an Papers of interest
 
 ## Aim

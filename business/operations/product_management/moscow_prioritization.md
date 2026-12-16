@@ -1,3 +1,8 @@
+---
+title: MoSCoW Prioritization
+description: Guide to MoSCoW prioritization technique for categorizing and prioritizing project requirements into Must have, Should have, Could have, and Won't have.
+---
+
 # MoSCoW Prioritization
 
 The analysis of the priority of requirements for a project, can be defined through a technique called MoSCoW Prioritization.

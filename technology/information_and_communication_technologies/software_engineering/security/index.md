@@ -1,3 +1,8 @@
+---
+title: "Security in Softwares"
+description: "This article explains the security considerations in place for securing an application. The security uses the [OSI Model](/technology/information_and_communication_technologies/net..."
+---
+
 # Security in Softwares
 
 This article explains the security considerations in place for securing an application. The security uses the [OSI Model](/technology/information_and_communication_technologies/networks/osi_model.md).

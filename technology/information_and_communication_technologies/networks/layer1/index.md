@@ -1,3 +1,8 @@
+---
+title: "Physical Layer(OSI Layer 1)"
+description: "The Physical layer is the lowest layer of the OSI model. It defined the mechanical, electrical and procedural specifications for activating, maintaining, and deactivating the physi..."
+---
+
 # Physical Layer(OSI Layer 1)
 
 The Physical layer is the lowest layer of the OSI model. It defined the mechanical, electrical and procedural specifications for activating, maintaining, and deactivating the physical connection between communicating network systems.

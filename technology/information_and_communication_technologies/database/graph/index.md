@@ -1,3 +1,8 @@
+---
+title: "Graph DBs"
+description: "Graph Databases are specialized NoSQL databases designed to model and store data as graphs. In this model, entities are represented as **nodes**, relationships between them as **ed..."
+---
+
 # Graph DBs
 
 Graph Databases are specialized NoSQL databases designed to model and store data as graphs. In this model, entities are represented as **nodes**, relationships between them as **edges**, and both nodes and edges can have **properties**. This structure is particularly effective for representing and querying complex relationships and interconnected data.

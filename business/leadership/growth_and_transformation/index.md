@@ -1,3 +1,8 @@
+---
+title: Growth and Transformation
+description: Guide to organizational growth strategies, transformation methodologies, and case studies for leading successful change initiatives.
+---
+
 # Growth and Transformation
 
 ## Case Studies

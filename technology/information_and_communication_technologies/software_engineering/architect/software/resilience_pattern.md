@@ -1,3 +1,8 @@
+---
+title: "Resilience Pattern"
+description: "**Resilience** is a system's ability to continue providing an acceptable level of service when components fail, become slow, overloaded, or temporarily unavailable—and to recover g..."
+---
+
 # Resilience Pattern
 
 **Resilience** is a system's ability to continue providing an acceptable level of service when components fail, become slow, overloaded, or temporarily unavailable—and to recover gracefully when the underlying problem is resolved.

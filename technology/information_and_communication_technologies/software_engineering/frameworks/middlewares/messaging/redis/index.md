@@ -1,3 +1,8 @@
+---
+title: "Redis"
+description: "Perfect — Redis is one of those tools that looks simple at first (a “fast in-memory key-value store”) but has **many core concepts**. Let’s go through them in detail, and then cove..."
+---
+
 # Redis
 
 Perfect — Redis is one of those tools that looks simple at first (a “fast in-memory key-value store”) but has **many core concepts**. Let’s go through them in detail, and then cover **security best practices** for a Redis node.

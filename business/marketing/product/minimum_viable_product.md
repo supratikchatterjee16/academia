@@ -1,3 +1,10 @@
+---
+title: "Minimum Viable Producct"
+description: "Principle: Build the simplest version of the product that delivers core value and solves a key customer problem.
+
+The principle of developing a Minimum Viable Product (MVP) is to c..."
+---
+
 # Minimum Viable Producct
 
 Principle: Build the simplest version of the product that delivers core value and solves a key customer problem.

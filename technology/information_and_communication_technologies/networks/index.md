@@ -1,3 +1,14 @@
+---
+title: "Networks"
+description: "In **Information Technology (IT)**, **networks** are defined as:
+
+---
+
+### Definition
+
+> A **network** is a collection of interconnected devices (such as computers, servers, router..."
+---
+
 # Networks
 
 In **Information Technology (IT)**, **networks** are defined as:

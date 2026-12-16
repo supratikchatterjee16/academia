@@ -1,3 +1,8 @@
+---
+title: "Python"
+description: "Python is a **high-level, interpreted, general-purpose programming language** known for its simplicity, readability, and versatility. It supports multiple paradigms, including **ob..."
+---
+
 # Python
 
 Python is a **high-level, interpreted, general-purpose programming language** known for its simplicity, readability, and versatility. It supports multiple paradigms, including **object-oriented, procedural, and functional programming**. Because of its clean syntax and rich ecosystem, Python is widely used in web development, data science, artificial intelligence, automation, and more.

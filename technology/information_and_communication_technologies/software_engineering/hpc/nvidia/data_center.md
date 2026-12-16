@@ -1,3 +1,16 @@
+---
+title: "NVIDIA Data Center"
+description: "NVIDIA observes the AI Scaling Laws of:
+
+1. Pre-training scaling
+2. Post Training scaling
+3. Test-Time scaling
+
+### **1. Pre-training Scaling**
+
+* **What it is:** Scaling laws that..."
+---
+
 # NVIDIA Data Center
 
 NVIDIA observes the AI Scaling Laws of:

@@ -1,3 +1,8 @@
+---
+title: Sales
+description: Comprehensive guide to sales strategies, pricing models, proposal writing, and customer acquisition techniques.
+---
+
 # Sales
 
 Sales are activities related to selling or the number of goods sold in a given targeted time period.

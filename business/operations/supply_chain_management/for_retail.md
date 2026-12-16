@@ -1,3 +1,10 @@
+---
+title: "For Retail"
+description: "Overview of For Retail and its key concepts and applications."
+---
+
+
+
 Direct selling : Producer sells product to Consumer without intermediaries
 Indirect selling : Product sold through Retailers, through Single tier, Multi-Tier or Hybrid tier supply chain.
 

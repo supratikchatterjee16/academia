@@ -1,3 +1,11 @@
+---
+title: "Prompt Engineering with ChatGPT"
+description: "How are LLMs segregated for ChatGPT :
+
+1. Base LLM : Predicts next word based on text training data.
+2. Instruction Tuned LLM : Tries to follow instructions. Uses RLHF - Reinforcem..."
+---
+
 # Prompt Engineering with ChatGPT
 
 How are LLMs segregated for ChatGPT :

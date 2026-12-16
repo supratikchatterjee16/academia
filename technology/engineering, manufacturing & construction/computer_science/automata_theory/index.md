@@ -1,3 +1,8 @@
+---
+title: "Automata Theory"
+description: "It is the study of abstract machines and Automata(relatively self operating machine, designed to automatically follow a predetermined sequence of operations, or respond to predeter..."
+---
+
 # Automata Theory
 
 It is the study of abstract machines and Automata(relatively self operating machine, designed to automatically follow a predetermined sequence of operations, or respond to predetermined instructions) and of computational problems and how to solve them.

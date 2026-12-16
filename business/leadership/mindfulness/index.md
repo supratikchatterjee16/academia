@@ -1,3 +1,8 @@
+---
+title: Mindfulness
+description: Guide to mindfulness practices for emotional intelligence development, present-moment awareness, and stress management in leadership.
+---
+
 # Mindfulness
 
 Being in the present moment is called mindfulness.

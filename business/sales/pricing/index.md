@@ -1,3 +1,12 @@
+---
+title: "Pricing"
+description: "Pricing is defined as the amount of money that you charge for your products. It contains indicators such as how much you value your brand, product, and customers.
+
+## Strategies
+
+T..."
+---
+
 # Pricing
 
 Pricing is defined as the amount of money that you charge for your products. It contains indicators such as how much you value your brand, product, and customers.

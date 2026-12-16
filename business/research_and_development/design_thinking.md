@@ -1,3 +1,16 @@
+---
+title: "Design Thinking"
+description: "David Kelly & Tim Brown
+
+Design Thinking : 
+
+Focus on needs of user.
+Understand Context and Culture.
+Observation and Qualitative Data.
+
+Emphathize -> Define -> Ideate -> Prototype ..."
+---
+
 # Design Thinking
 
 David Kelly & Tim Brown

@@ -1,3 +1,14 @@
+---
+title: "Green Software"
+description: "## Principles
+
+Base :
+
+1. Energy Efficient : Consume the least amount of electricity possible
+2. Hardware Efficiency : Use the least amount of embodied carbon as possible
+3. Carbon..."
+---
+
 # Green Software
 
 ## Principles

@@ -1,3 +1,10 @@
+---
+title: "Java - Remote Method Invocation"
+description: "## 1. Historical Background
+
+* **Early Distributed Systems (1980s–1990s):** As distributed computing grew in importance, developers sought ways to allow programs on different machi..."
+---
+
 # Java - Remote Method Invocation
 
 ## 1. Historical Background

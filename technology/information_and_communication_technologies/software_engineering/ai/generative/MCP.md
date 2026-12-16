@@ -1,3 +1,8 @@
+---
+title: "Model Context Protocol"
+description: "**Model Context Protocol (MCP)** is an open interoperability protocol designed to let AI models securely access tools, data sources, and services through a standardized interface. ..."
+---
+
 # Model Context Protocol
 
 **Model Context Protocol (MCP)** is an open interoperability protocol designed to let AI models securely access tools, data sources, and services through a standardized interface. It enables agents and LLM-powered applications to discover capabilities and invoke them dynamically, rather than relying on hard-coded integrations.

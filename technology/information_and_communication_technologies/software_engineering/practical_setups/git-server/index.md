@@ -1,3 +1,12 @@
+---
+title: "Setting Up a Git Server with SSH Key-Based Access"
+description: "This guide explains how to set up a Git server with SSH key-based authentication.
+
+## Prerequisites
+- A Linux server with SSH access.
+- Git installed on the server (`sudo apt insta..."
+---
+
 # Setting Up a Git Server with SSH Key-Based Access
 
 This guide explains how to set up a Git server with SSH key-based authentication.

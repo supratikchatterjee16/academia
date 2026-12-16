@@ -1,3 +1,8 @@
+---
+title: Process Improvement
+description: Guide to process improvement methodologies and techniques for enhancing business processes and operational efficiency.
+---
+
 # Process Improvement
 
 A topic that deals with multiple methods to improve and make a particular process better.

@@ -1,3 +1,14 @@
+---
+title: "Generative AI"
+description: "Google says that it started the Generative AI revolution.
+
+Google states that it is a leader in Large Language Models and Enterprise Solutions.
+
+## What is GenAI?
+
+Classical ML use..."
+---
+
 # Generative AI
 
 Google says that it started the Generative AI revolution.

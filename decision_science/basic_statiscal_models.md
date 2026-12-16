@@ -1,3 +1,17 @@
+---
+title: "Basic Statistic Models in Decision Sciences"
+description: "We explore the basic statistical models used in decision sciences here.
+
+The basic models include:
+
+- Central Limit Theorem
+- Distributions
+- Dispersions
+- Population
+- Sample
+- T ..."
+---
+
 # Basic Statistic Models in Decision Sciences
 
 We explore the basic statistical models used in decision sciences here.

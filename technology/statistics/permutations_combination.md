@@ -1,3 +1,12 @@
+---
+title: "Permutations and combinations"
+description: "Lookout for or and and scenario.
+
+Example : Given 3 pens and 2 markers, how many ways, can you pick any one of them? How many ways can you pick a pen and a marker?
+
+The first case ..."
+---
+
 # Permutations and combinations
 
 Lookout for or and and scenario.

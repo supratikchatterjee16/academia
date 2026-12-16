@@ -1,3 +1,8 @@
+---
+title: Presentation Workshop
+description: Comprehensive guide to effective presentation skills, including structure, delivery techniques, and audience engagement strategies.
+---
+
 # Presentation Workshop
 
 | What they... | Before | After |

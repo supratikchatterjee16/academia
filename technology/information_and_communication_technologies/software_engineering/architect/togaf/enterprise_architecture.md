@@ -1,3 +1,17 @@
+---
+title: "Enterprise Architecture"
+description: "Enterprise Architecture is in the context of a complete enterprise that consists of :
+
+- Business processes
+- Information
+- Technology
+- Infrastructure
+
+it can also include :
+
+1. P..."
+---
+
 # Enterprise Architecture
 
 Enterprise Architecture is in the context of a complete enterprise that consists of :

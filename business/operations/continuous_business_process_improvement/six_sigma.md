@@ -1,3 +1,8 @@
+---
+title: Six Sigma
+description: Comprehensive guide to Six Sigma methodologies, statistical quality management, and defect reduction techniques for process improvement.
+---
+
 # Six Sigma
 
 Six Sigma (6σ) is a set of techniques and tools for process improvement. It was introduced by American engineer Bill Smith while working at Motorola in 1986. A six sigma process is one in which 99.99966% of all opportunities to produce some feature of a part are statistically expected to be free of defects.

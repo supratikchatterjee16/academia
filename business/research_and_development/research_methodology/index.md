@@ -1,3 +1,8 @@
+---
+title: "Research Methodology"
+description: "Various methods and techniques used to present the research beautifully is called research methodology. The procedures enhance the research process and it exposes the way research ..."
+---
+
 # Research Methodology
 
 Various methods and techniques used to present the research beautifully is called research methodology. The procedures enhance the research process and it exposes the way research is carried out. It helps to explain the methods used in research and presents the idea to the audience in an elegant manner that depends mainly on the researcher. Various methods are used in the research to explain the ideas and we will see the types in this article. However, the selection of the method purely depends on the researcher and the type does not adhere to any requirements. Researchers have to be satisfied with the methods.

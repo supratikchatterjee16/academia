@@ -1,3 +1,11 @@
+---
+title: "Preliminary Phase"
+description: "This phase creates the architecture capability of an architecture.
+
+- Preparation and initiation activities to create an Architecture Capability
+    - Defining roles and responsibi..."
+---
+
 # Preliminary Phase
 
 This phase creates the architecture capability of an architecture.

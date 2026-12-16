@@ -1,3 +1,12 @@
+---
+title: "Introduction"
+description: "Enterprise - any collection of organizations that have common goals
+
+- one or more specific areas of interest
+- may comprise of multiple enterprise
+- may include partners, supplier..."
+---
+
 # Introduction
 
 Enterprise - any collection of organizations that have common goals

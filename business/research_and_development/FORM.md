@@ -1,3 +1,12 @@
+---
+title: "FORM : Derived from perFORMance"
+description: "This is an iterative approach to develop and innovate in teams, that is propreitary to Accenture.
+
+It has 5 phases which are :
+
+1. Discover : Spend time with users to understand th..."
+---
+
 # FORM : Derived from perFORMance
 
 This is an iterative approach to develop and innovate in teams, that is propreitary to Accenture.

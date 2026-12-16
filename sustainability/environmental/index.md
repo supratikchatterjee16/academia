@@ -1,3 +1,8 @@
+---
+title: "Environment Sustainability"
+description: "**Environmental sustainability** refers to the responsible use and protection of the natural environment through practices that ensure its long-term health and availability for fut..."
+---
+
 # Environment Sustainability
 
 **Environmental sustainability** refers to the responsible use and protection of the natural environment through practices that ensure its long-term health and availability for future generations.

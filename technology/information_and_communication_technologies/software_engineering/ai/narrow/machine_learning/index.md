@@ -1,3 +1,14 @@
+---
+title: "Machine learning"
+description: "1. Supervised Learning
+2. Unsupervised learning
+3. Reinforcement learning
+
+## Supervised Learning
+
+We enter a set of inputs and outputs, to help a program generalize it, using a be..."
+---
+
 # Machine learning
 
 1. Supervised Learning

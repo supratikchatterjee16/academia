@@ -1,3 +1,10 @@
+---
+title: "OpenMP API"
+description: "Open Message Passing Appliation Programming Interface.
+
+OpenMP is an API that supports multi-platfor shared-memory multiproessing programming iin C, C++, and Fortran, on several pl..."
+---
+
 # OpenMP API
 
 Open Message Passing Appliation Programming Interface.

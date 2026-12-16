@@ -1,3 +1,15 @@
+---
+title: "Quality of RDBMS implementations"
+description: "There are various ways to look at quality of RDBMS implementations. 2 largest perspectives are:
+
+1. Data Quality
+2. Performance
+
+## Data Quality
+
+Here’s an organized list of common..."
+---
+
 # Quality of RDBMS implementations
 
 There are various ways to look at quality of RDBMS implementations. 2 largest perspectives are:

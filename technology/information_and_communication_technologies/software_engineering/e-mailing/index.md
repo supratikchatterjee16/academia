@@ -1,3 +1,8 @@
+---
+title: "E-Mailing"
+description: "![How Email Works](how-does-email-work.svg)"
+---
+
 # E-Mailing
 
 ![How Email Works](how-does-email-work.svg)

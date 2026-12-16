@@ -1,3 +1,8 @@
+---
+title: "Vaadin Flow"
+description: "> Short summary: **Vaadin Flow** is the server-side Java framework in the Vaadin platform that lets you build web UIs using Java components that are rendered to the browser as Web ..."
+---
+
 # Vaadin Flow
 
 > Short summary: **Vaadin Flow** is the server-side Java framework in the Vaadin platform that lets you build web UIs using Java components that are rendered to the browser as Web Components. The runtime keeps UI state on the server and synchronizes updates to the client. ([Vaadin][1])

@@ -1,3 +1,8 @@
+---
+title: Secure Software Development Lifecycle
+description: Comprehensive guide to secure SDLC practices, security phases, and integrating security throughout the software development process.
+---
+
 # Secure Software Development Lifecycle
 
 There are several phases in this model. Each of the phases and work to be done within it are listed here.

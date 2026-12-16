@@ -1,3 +1,8 @@
+---
+title: Business Analysis for Project Manager
+description: Guide to business analysis roles and responsibilities for project managers in identifying business needs and recommending solutions.
+---
+
 # Business Analysis for **Project Manager**
 
 BA : A set of activities that are done to identify business needs in order to recommend relevant solutions 

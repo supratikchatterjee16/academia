@@ -1,3 +1,12 @@
+---
+title: "Spring"
+description: "Absolutely. A useful way to organize your notes is to think of **Spring as an ecosystem**, not as a single framework.
+
+## 1. Brief history of Spring
+
+![Image](./res/spring_timeline..."
+---
+
 # Spring
 
 Absolutely. A useful way to organize your notes is to think of **Spring as an ecosystem**, not as a single framework.

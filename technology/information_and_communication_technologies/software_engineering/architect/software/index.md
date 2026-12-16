@@ -1,3 +1,12 @@
+---
+title: "Software architecture patterns"
+description: "## 1 Layered (N-Tier) Architecture
+
+**Description**
+
+* Classic organization of application logic into stacked layers (Presentation, Application/Service, Business/domain, Persistenc..."
+---
+
 # Software architecture patterns
 
 ## 1 Layered (N-Tier) Architecture

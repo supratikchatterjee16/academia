@@ -1,3 +1,11 @@
+---
+title: "Topics to study for understanding complete software estimation"
+description: "1. Value Adjustment factor = (Total degree of influence(TDI) * 0.01) + 0.65
+2. Functional point analysis
+3. Production support estimation(agent based and software based)
+4. Full ti..."
+---
+
 # Topics to study for understanding complete software estimation
 
 1. Value Adjustment factor = (Total degree of influence(TDI) * 0.01) + 0.65

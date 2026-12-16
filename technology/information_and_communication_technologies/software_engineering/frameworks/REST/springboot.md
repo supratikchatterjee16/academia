@@ -1,3 +1,20 @@
+---
+title: "REST using Spring Boot"
+description: "Spring Boot 
+
+Dependencies required:
+
+1. spring-boot-starter-parent
+2. spring-boot-starter-web
+
+Core Concepts:
+
+- Dependency Injection
+- Exception Handling
+- ORM
+- Spring Expressio..."
+---
+
 # REST using Spring Boot
 
 Spring Boot 

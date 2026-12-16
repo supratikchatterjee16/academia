@@ -1,3 +1,14 @@
+---
+title: "Principles in Software Engineering"
+description: "## SOLID
+
+Acronym for :
+
+1. Single responsibility : Classes should have a single resposibility
+2. Open/Close : Open for extension, closed for modifications
+3. Liskov Subsitution : ..."
+---
+
 # Principles in Software Engineering
 
 ## SOLID

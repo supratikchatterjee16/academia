@@ -1,3 +1,8 @@
+---
+title: Business Analyst and Project Manager Collaboration
+description: Guide to effective collaboration between business analysts and project managers, addressing common reasons for project failure.
+---
+
 # Collaboration between Business Analyst and Project Manager
 
 Why Projects Fail

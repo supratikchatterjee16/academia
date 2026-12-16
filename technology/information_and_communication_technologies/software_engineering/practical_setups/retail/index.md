@@ -1,3 +1,21 @@
+---
+title: "Retail - A setup guide"
+description: "Considerations : 
+
+1. Size of assortment
+2. Number of daily users
+3. Number of concurrent users
+
+Available DNS :
+
+1. GoDaddy
+2. Hostinger
+
+Available Hosting services : 
+
+1. Hosting..."
+---
+
 # Retail - A setup guide
 
 Considerations : 

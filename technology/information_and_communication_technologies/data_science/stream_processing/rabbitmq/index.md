@@ -1,3 +1,8 @@
+---
+title: "RabbitMQ"
+description: "RabbitMQ is an open-source message broker that implements the **AMQP (Advanced Message Queuing Protocol)**. It acts as a middleman between producers (senders) and consumers (receiv..."
+---
+
 # RabbitMQ
 
 RabbitMQ is an open-source message broker that implements the **AMQP (Advanced Message Queuing Protocol)**. It acts as a middleman between producers (senders) and consumers (receivers), enabling **asynchronous communication**, decoupling, and reliable delivery of messages in distributed systems.

@@ -1,3 +1,11 @@
+---
+title: "Design Thinking"
+description: "## Attributes
+
+1. Human Centered - Design thinking focuses on empathizing with people
+2. Creative and Playful - reframe the problem and look at it from various perspectives in orde..."
+---
+
 # Design Thinking
 
 ## Attributes

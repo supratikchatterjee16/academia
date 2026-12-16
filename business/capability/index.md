@@ -1,3 +1,8 @@
+---
+title: Capabilities
+description: Guide to business capabilities framework, organizational competencies, and capability maturity models for achieving objectives and delivering value.
+---
+
 # Capabilities
 
 **Business capabilities** are the core abilities or capacities that an organization needs to **achieve its objectives**, **deliver value**, and **operate effectively**.

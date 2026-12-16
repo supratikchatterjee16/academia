@@ -1,3 +1,11 @@
+---
+title: "Loss function"
+description: "It is a relation of expected outcome to desired outcome,
+or the difference between actual to predicted values.
+
+This is however in a broad sense, as the loss functions are more oft..."
+---
+
 # Loss function
 
 It is a relation of expected outcome to desired outcome,

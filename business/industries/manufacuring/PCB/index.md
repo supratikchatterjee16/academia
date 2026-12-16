@@ -1,3 +1,8 @@
+---
+title: "Manufacturing Printed Circuit Boards(PCB)"
+description: "PCB : an electronic circuit consisting of thin strips of a conducting material such as copper, which have been etched from a layer fixed to a flat insulating sheet called a printed..."
+---
+
 # Manufacturing Printed Circuit Boards(PCB)
 
 PCB : an electronic circuit consisting of thin strips of a conducting material such as copper, which have been etched from a layer fixed to a flat insulating sheet called a printed circuit board, and to which integrated circuits and other components are attached.

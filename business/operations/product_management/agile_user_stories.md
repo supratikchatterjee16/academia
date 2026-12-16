@@ -1,3 +1,8 @@
+---
+title: Agile User Stories
+description: Guide to planning and writing effective user stories in agile development for better product outcomes.
+---
+
 # Planning User Stories with Agile
 
 When the Plan Fails :

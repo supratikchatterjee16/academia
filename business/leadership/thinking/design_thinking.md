@@ -1,3 +1,16 @@
+---
+title: "Design Thinking"
+description: "This is the structured thought process behind turning a thought into a product.
+
+The steps that are involved in this are :
+1. Emphathize
+2. Define
+3. Ideate
+4. Ideate
+5. Prototype
+..."
+---
+
 # Design Thinking
 
 This is the structured thought process behind turning a thought into a product.

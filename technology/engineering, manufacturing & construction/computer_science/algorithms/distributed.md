@@ -1,3 +1,8 @@
+---
+title: "Distributed Algorithm"
+description: "A **distributed algorithm** is an algorithm designed to **run across multiple computers (nodes or processes)** connected by a network, where each node has **limited knowledge** and..."
+---
+
 # Distributed Algorithm
 
 A **distributed algorithm** is an algorithm designed to **run across multiple computers (nodes or processes)** connected by a network, where each node has **limited knowledge** and communicates with others by **sending and receiving messages**.

@@ -1,3 +1,17 @@
+---
+title: "Learning Agility"
+description: "## Phase 1
+1. Interest
+2. Motivation
+
+## Phase 2
+1. Familiarize with the topic
+2. Collaborate with others for preparing a learning plan
+
+## Phase 3
+1. Practice what you are learnin..."
+---
+
 # Learning Agility
 
 ## Phase 1

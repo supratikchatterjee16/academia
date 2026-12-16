@@ -1,3 +1,11 @@
+---
+title: "Theory of Computation:"
+description: "Formal Language, Non-Computational Problems, Diagonal
+Argument, Russels’s Paradox.
+Regular Language Models: Deterministic Finite Automaton (DFA), Non-Deterministic
+Finite Automaton..."
+---
+
 # Theory of Computation:
 
 Formal Language, Non-Computational Problems, Diagonal

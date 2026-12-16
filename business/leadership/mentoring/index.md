@@ -1,3 +1,8 @@
+---
+title: Mentoring
+description: Comprehensive guide to mentoring relationships, best practices for senior-junior employee development, and career growth strategies.
+---
+
 # Mentoring
 
 Mentoring is a reciprocal and collaborative at-will relationship that most often occurs between a senior and junior employee for the purpose of the mentee's growth, learning, and career development.

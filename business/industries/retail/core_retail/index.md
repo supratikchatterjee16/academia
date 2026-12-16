@@ -1,3 +1,8 @@
+---
+title: Retail
+description: Comprehensive guide to retail operations, digital commerce, supply chain planning, and in-store techniques.
+---
+
 # Retail
 
 Some new terms : CPG industry, In-Store techniques, Digital Commerce, with Digital Marketing and Intellectual Property Rights

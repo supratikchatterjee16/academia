@@ -1,3 +1,8 @@
+---
+title: "Serial/Sequential Algorithm"
+description: "A **serial algorithm** (also called a **sequential algorithm**) is an algorithm that performs its operations **one after another** in a **single sequence** — **without any parallel..."
+---
+
 # Serial/Sequential Algorithm
 
 A **serial algorithm** (also called a **sequential algorithm**) is an algorithm that performs its operations **one after another** in a **single sequence** — **without any parallelism or concurrency**.

@@ -1,3 +1,10 @@
+---
+title: "Message-Oriented Middleware"
+description: "**Message-Oriented Middleware** is a **software layer** that enables distributed systems to communicate by **sending and receiving messages asynchronously**.
+
+Instead of applicatio..."
+---
+
 # Message-Oriented Middleware
 
 **Message-Oriented Middleware** is a **software layer** that enables distributed systems to communicate by **sending and receiving messages asynchronously**.

@@ -1,3 +1,18 @@
+---
+title: "Certificates"
+description: "Fundamental - AWS Certified Cloud Practitioner
+
+Architect:
+
+1. AWS Certified SA - Associate
+2. AWS Certified SA - Professional
+
+DevOps:
+
+1. AWS Certified Developer
+2. AWS Certified..."
+---
+
 # Certificates
 
 Fundamental - AWS Certified Cloud Practitioner

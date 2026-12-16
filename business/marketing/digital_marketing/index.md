@@ -1,3 +1,8 @@
+---
+title: Digital Marketing
+description: Comprehensive guide to digital marketing channels, tools, and strategies including social media, SEO, email marketing, and content creation.
+---
+
 ## Channels for digital marketing
 
 1. Social Media

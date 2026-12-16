@@ -1,3 +1,12 @@
+---
+title: "Accelerated Computing with CUDA on C/C++"
+description: "This is a certified course within NVIDIA DLI.
+
+The work done by GPU is assynchronous. The process needs to wait for synchronizing using ```cudaDeviceSynchronize()```.
+
+Parts of a G..."
+---
+
 # Accelerated Computing with CUDA on C/C++
 
 This is a certified course within NVIDIA DLI.

@@ -1,3 +1,8 @@
+---
+title: "GraphQL"
+description: "It is a data query and manipulation language that allows specifying what data is to be retrieved or modified. This is a control/signalling plane technology developed by Facebook in..."
+---
+
 # GraphQL
 
 It is a data query and manipulation language that allows specifying what data is to be retrieved or modified. This is a control/signalling plane technology developed by Facebook in 2012 and open sourced in 2015, and is now maintained by the GraphQL foundation, hosted by the non-profit Linux foundation.

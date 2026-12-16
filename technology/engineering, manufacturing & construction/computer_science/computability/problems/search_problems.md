@@ -1,3 +1,8 @@
+---
+title: "Search Problems - Common Algorithms"
+description: "Search algorithms are methods for exploring data structures or solution spaces to **find a specific value, goal, or optimal configuration**. They're foundational in **AI, pathfindi..."
+---
+
 # Search Problems - Common Algorithms
 
 Search algorithms are methods for exploring data structures or solution spaces to **find a specific value, goal, or optimal configuration**. They're foundational in **AI, pathfinding, game theory, databases, and optimization**.

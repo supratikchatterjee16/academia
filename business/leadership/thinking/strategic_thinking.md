@@ -1,3 +1,12 @@
+---
+title: "Strategic Thinking"
+description: "It involves understanding the big picture, making connections and deciphering trends to unique business insights.
+
+1. Understand the Context
+2. Connect Ideas and people
+3. Reflect ..."
+---
+
 # Strategic Thinking
 
 It involves understanding the big picture, making connections and deciphering trends to unique business insights.

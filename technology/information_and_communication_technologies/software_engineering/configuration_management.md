@@ -1,3 +1,17 @@
+---
+title: "Configuration Management"
+description: "Members :
+
+1. Configuration Manager
+2. Engagement Partner/Project Partner
+3. Project Manager
+4. Client Team Lead
+5. Accenture Team Member
+6. Quality Process Improvement Liason
+
+## ..."
+---
+
 # Configuration Management
 
 Members :

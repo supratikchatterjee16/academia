@@ -1,3 +1,11 @@
+---
+title: "PyTorch Lightning"
+description: "**Lightning** (formerly *PyTorch Lightning*) is a deep learning framework that structures PyTorch code to:
+
+* **Remove engineering boilerplate**
+* **Scale seamlessly** (multi-GPU, ..."
+---
+
 # PyTorch Lightning
 
 **Lightning** (formerly *PyTorch Lightning*) is a deep learning framework that structures PyTorch code to:

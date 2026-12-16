@@ -1,3 +1,8 @@
+---
+title: "Machine Learning"
+description: "A subset of artificial intelligence that allows computers to learn from data without being explicitly programmed, enabling them to improve their performance and make predeictions o..."
+---
+
 # Machine Learning
 
 A subset of artificial intelligence that allows computers to learn from data without being explicitly programmed, enabling them to improve their performance and make predeictions or decisions based on that data.

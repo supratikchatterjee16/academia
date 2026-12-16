@@ -1,3 +1,8 @@
+---
+title: Collaboration
+description: Guide to collaborative decision-making frameworks, addressing challenges and benefits with practical approaches for team alignment and high-velocity decisions.
+---
+
 # Collaboration
 
 Challenges : 

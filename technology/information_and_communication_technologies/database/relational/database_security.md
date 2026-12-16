@@ -1,3 +1,12 @@
+---
+title: "Database Security"
+description: "Databases often store confidential and personal information, so it needs to be secured.
+
+First level is with logins. 2 ways of doing so is SSO based and Basic Login based.
+
+Second ..."
+---
+
 # Database Security
 
 Databases often store confidential and personal information, so it needs to be secured.

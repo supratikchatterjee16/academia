@@ -1,3 +1,11 @@
+---
+title: "AWS Architect Certification details"
+description: "Important components : 
+
+1. Authentication and Authorization through Identity and Access Management(IAM) & Roles based access
+2. Compute via Lambda, Elastic Compute, and Containers..."
+---
+
 # AWS Architect Certification details
 
 Important components : 

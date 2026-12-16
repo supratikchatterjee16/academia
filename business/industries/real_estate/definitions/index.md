@@ -1,3 +1,8 @@
+---
+title: Real Estate
+description: Comprehensive guide to real estate fundamentals, property types, asset classes, and the role of real estate in the economy.
+---
+
 # Real Estate
 
 Real estate refers to property consisting of land, buildings, and natural resources, including the rights associated with owning or using the property. It encompasses both the physical structures and the land on which they are situated. Real estate is a significant asset class and plays a crucial role in various sectors of the economy, including residential, commercial, industrial, and agricultural.

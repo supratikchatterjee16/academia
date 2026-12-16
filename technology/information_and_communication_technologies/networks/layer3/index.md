@@ -1,3 +1,8 @@
+---
+title: "Network Layer(OSI Layer 3)"
+description: "The **Network Layer** is responsible for **logical addressing, routing, and forwarding of data** across interconnected networks. While the Data Link Layer (Layer 2) handles communi..."
+---
+
 # Network Layer(OSI Layer 3)
 
 The **Network Layer** is responsible for **logical addressing, routing, and forwarding of data** across interconnected networks. While the Data Link Layer (Layer 2) handles communication on the same local network (or link), the Network Layer ensures data can **travel across different networks** to reach its final destination.

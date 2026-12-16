@@ -1,3 +1,12 @@
+---
+title: "NumPy"
+description: "**NumPy (Numerical Python)** is an open-source Python library for numerical computing.
+It provides:
+
+* A powerful **n-dimensional array object** (`ndarray`)
+* Mathematical operatio..."
+---
+
 # NumPy
 
 **NumPy (Numerical Python)** is an open-source Python library for numerical computing.

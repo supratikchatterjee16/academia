@@ -1,3 +1,12 @@
+---
+title: "Distributions in Data Science"
+description: "## Discrete Distributions
+These are used when the variable can take on only specific, separate values (usually counts).
+
+### Binomial Distribution
+Use: Models the number of success..."
+---
+
 # Distributions in Data Science
 
 ## Discrete Distributions

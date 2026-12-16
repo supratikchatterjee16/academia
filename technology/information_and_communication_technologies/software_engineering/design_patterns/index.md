@@ -1,3 +1,8 @@
+---
+title: "Design Patterns(software)"
+description: "In software engineering, a design pattern represents a general, reusable solution to a commonly occurring problem within a specific context during software design. It is not a fini..."
+---
+
 # Design Patterns(software)
 
 In software engineering, a design pattern represents a general, reusable solution to a commonly occurring problem within a specific context during software design. It is not a finished design that can be directly converted into code, but rather a template or blueprint that can be adapted to solve particular design problems in a structured and efficient way.

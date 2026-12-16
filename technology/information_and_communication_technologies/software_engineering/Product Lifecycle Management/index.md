@@ -1,3 +1,10 @@
+---
+title: "Product Lifecycle Management"
+description: "Product Lifecycle Management is a strategic approach to creating and managing a company's product-related intellectual capital, from its initial conception to retirement.
+
+Products..."
+---
+
 # Product Lifecycle Management
 
 Product Lifecycle Management is a strategic approach to creating and managing a company's product-related intellectual capital, from its initial conception to retirement.

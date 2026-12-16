@@ -1,3 +1,17 @@
+---
+title: "Convenient Arduino Makefile"
+description: "The convenient method of making and pushing arduino code.
+
+A sample code for arduino looks like : 
+
+```C
+#include<Arduino.h>
+
+const int LED =  13;    // Onboard LED 
+
+void setup() ..."
+---
+
 # Convenient Arduino Makefile
 
 The convenient method of making and pushing arduino code.

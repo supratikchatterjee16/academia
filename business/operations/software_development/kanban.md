@@ -1,3 +1,8 @@
+---
+title: Kanban Board
+description: Guide to Kanban methodology, visual work management, and flow optimization for improving team productivity and delivery.
+---
+
 # Kanban Board
 
 What is it for :

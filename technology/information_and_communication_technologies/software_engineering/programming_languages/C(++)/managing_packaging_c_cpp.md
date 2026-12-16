@@ -1,3 +1,9 @@
+---
+title: "Packaging C/C++ codebases"
+description: "Attempting to develop an efficient protocol library, the code had to be structrured and atomized for transfer and delivery.
+During this, the a lot of issues were encountered. To av..."
+---
+
 # Packaging C/C++ codebases
 
 Attempting to develop an efficient protocol library, the code had to be structrured and atomized for transfer and delivery.

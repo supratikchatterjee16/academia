@@ -1,3 +1,8 @@
+---
+title: "Optimization Problems - Common Algorithms"
+description: "Optimization algorithms are at the core of solving real-world problems where you want to **maximize or minimize** some objective under certain constraints. These algorithms are use..."
+---
+
 # Optimization Problems - Common Algorithms
 
 

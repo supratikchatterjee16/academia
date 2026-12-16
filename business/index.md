@@ -1,3 +1,8 @@
+---
+title: Business
+description: Comprehensive guide covering business fundamentals, functions, and operations including sales, marketing, leadership, finance, HR, R&D, and operations management.
+---
+
 # Business
 
 Business refers to the organized efforts and activities of individuals, groups, or entities aimed at producing goods or services with the primary goal of generating profit. It involves a range of activities, structures, and functions to create, deliver, and exchange products or services that fulfill the needs and wants of customers. Businesses can take various forms, including sole proprietorships, partnerships, corporations, and more.

@@ -1,3 +1,8 @@
+---
+title: Tenant Companies
+description: Guide to tenant companies, lease agreements, and the relationship between tenants and property owners in real estate.
+---
+
 # Definition: Tenant Companies
 
 Tenant companies are businesses or organizations that lease or rent space in a property owned by another entity, typically referred to as the landlord or property owner. They are the occupants or users of the leased premises.

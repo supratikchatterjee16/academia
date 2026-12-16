@@ -1,3 +1,8 @@
+---
+title: Investing
+description: Comprehensive guide to investing strategies, capital allocation, and generating positive returns through various financial projects and undertakings.
+---
+
 # Investing
 
 Investing, broadly, is putting money to work for a period of time in some sort of project or undertaking in order to generate positive returns (i.e., profits that exceed the amount of the initial investment). It is the act of allocating resources, usually capital (i.e., money), with the expectation of generating an income, profit, or gains.

@@ -1,3 +1,8 @@
+---
+title: Decision Making
+description: Comprehensive guide to decision-making frameworks including strategic, tactical, and operational decisions with cost-benefit analysis and bias mitigation.
+---
+
 # Decision Making
 
 1. Strategic Decisions and Routine Decisions

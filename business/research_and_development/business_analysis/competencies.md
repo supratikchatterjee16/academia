@@ -1,3 +1,11 @@
+---
+title: "BA Compentencies"
+description: "## Relationship Building and Management Skills
+
+1. Co-Creating : Working together to work towards a goal
+2. Establishing rapport and empathy : Ask questions such as tell me about t..."
+---
+
 # BA Compentencies
 
 ## Relationship Building and Management Skills

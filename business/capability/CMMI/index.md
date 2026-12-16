@@ -1,3 +1,8 @@
+---
+title: "Capability Maturity Model Integration"
+description: "- Reference : [CMMI for Development: Implementation guide by Mukund Chaudhary, Abhishek Chopra](https://accenture.percipio.com/books/da2c8fd0-2495-11e7-9772-0242c0a80506#epubcfi(/6..."
+---
+
 # Capability Maturity Model Integration
 
 - Reference : [CMMI for Development: Implementation guide by Mukund Chaudhary, Abhishek Chopra](https://accenture.percipio.com/books/da2c8fd0-2495-11e7-9772-0242c0a80506#epubcfi(/6/8!/4/2%5Bepubmain%5D/2%5Bch001_s1_1%5D/2/2/1:0))

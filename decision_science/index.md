@@ -1,3 +1,8 @@
+---
+title: Decision Sciences
+description: Comprehensive guide to decision-making frameworks, covering descriptive, predictive, prescriptive, and normative approaches with mathematical and behavioral foundations.
+---
+
 # Decision Sciences
 
 Decision Sciences is the study of quantitative and qualitative techniques used to understand and improve decision-making by analyzing data, modeling uncertainty, optimizing outcomes, and incorporating human behavior and strategic thinking.

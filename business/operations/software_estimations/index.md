@@ -1,3 +1,15 @@
+---
+title: "Estimation - TCS course 5474"
+description: "Estimation is required as the software industry faces challenges when it comes to costing and pricing. 
+
+Components in TCS framework :
+
+1. Size
+2. Effort
+3. Effort Adjustment
+4. Sc..."
+---
+
 # Estimation - TCS course 5474
 
 Estimation is required as the software industry faces challenges when it comes to costing and pricing. 

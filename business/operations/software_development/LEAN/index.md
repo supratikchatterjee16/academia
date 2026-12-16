@@ -1,3 +1,8 @@
+---
+title: LEAN Software Development
+description: Comprehensive guide to LEAN software development principles, waste elimination, and value-driven development practices.
+---
+
 # LEAN Software Development
 
 Lean development can be summarized by seven principles, very close in concept to lean manufacturing principles:

@@ -1,3 +1,20 @@
+---
+title: "Types"
+description: "1. class(var/val)
+2. is.numeric(var/val)
+
+Boolean can be written as True or False, but also as T or F. NA is also logical.
+
+numerics
+integer
+double
+complex
+raw
+character
+
+## Coerci..."
+---
+
 # Types
 
 1. class(var/val)

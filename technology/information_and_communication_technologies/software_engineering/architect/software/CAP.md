@@ -1,3 +1,16 @@
+---
+title: "CAP Theorem"
+description: "CAP refers to:
+
+* **C — Consistency**
+* **A — Availability**
+* **P — Partition tolerance**
+
+The theorem, in its strongest and most useful formulation, says:
+
+> **In an asynchronous..."
+---
+
 # CAP Theorem
 
 CAP refers to:

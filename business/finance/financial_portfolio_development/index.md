@@ -1,3 +1,8 @@
+---
+title: Financial Portfolio Development
+description: Guide to building financial infrastructure, credit systems, and portfolio management strategies with analysis of financial and governance institutions.
+---
+
 # Financial Portfolio Development
 
 This folder details decision chains for making a financial infrastructure in order for making a working credit chain.

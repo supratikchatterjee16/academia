@@ -1,3 +1,17 @@
+---
+title: "`requests`"
+description: "## 1. Purpose
+
+`requests` is a synchronous HTTP client library for Python.
+
+Its primary purpose is to make HTTP communication straightforward:
+
+```python
+import requests
+
+response ..."
+---
+
 # `requests`
 
 ## 1. Purpose

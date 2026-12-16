@@ -1,3 +1,10 @@
+---
+title: "Proposal Writing"
+description: "## Sales Cycle
+
+The sales cycle is a cyclic 7 stage process to succesfully convert leads into customers. It outlines he key steps that should be taken in rder to nuture a lead and ..."
+---
+
 # Proposal Writing
 
 ## Sales Cycle

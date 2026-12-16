@@ -1,3 +1,8 @@
+---
+title: "Conan - C/C++ Package Manager"
+description: "**Conan** is a **package manager for C and C++**. It helps developers **manage dependencies, build configurations, and package binaries** in a reproducible way. Since C++ has no si..."
+---
+
 # Conan - C/C++ Package Manager
 
 **Conan** is a **package manager for C and C++**. It helps developers **manage dependencies, build configurations, and package binaries** in a reproducible way. Since C++ has no single standardized build or package system (unlike Java with Maven or Rust with Cargo), Conan fills that gap. Works across operating systems, compilers (GCC, Clang, MSVC), and build systems (CMake, Meson, Autotools, etc.).

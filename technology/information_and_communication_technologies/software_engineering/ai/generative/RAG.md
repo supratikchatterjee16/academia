@@ -1,3 +1,8 @@
+---
+title: "Retrieval Augmented Generation"
+description: "**Retrieval-Augmented Generation (RAG)** is an architectural pattern that enhances large language models (LLMs) by grounding their responses in **external knowledge sources** retri..."
+---
+
 # Retrieval Augmented Generation
 
 **Retrieval-Augmented Generation (RAG)** is an architectural pattern that enhances large language models (LLMs) by grounding their responses in **external knowledge sources** retrieved at query time. Instead of relying solely on the model’s training data, RAG dynamically fetches relevant documents and conditions the model’s output on them.

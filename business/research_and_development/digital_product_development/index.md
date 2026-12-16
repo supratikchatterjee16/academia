@@ -1,3 +1,8 @@
+---
+title: "Digital Product Development"
+description: "**Digital Product Development** is the process of **planning, designing, building, testing, launching, and improving** a product that exists in digital form. These products are cre..."
+---
+
 # Digital Product Development
 
 **Digital Product Development** is the process of **planning, designing, building, testing, launching, and improving** a product that exists in digital form. These products are created to solve user problems, provide value, and typically operate through software and connected systems.

@@ -1,3 +1,8 @@
+---
+title: Agile Metrics
+description: Guide to agile metrics and measurements for tracking software project performance, including lead time, cycle time, and velocity.
+---
+
 # Agile Metrics
 
 For any software project, the following metrics are tracked :

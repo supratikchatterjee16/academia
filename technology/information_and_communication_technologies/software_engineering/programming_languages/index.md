@@ -1,3 +1,10 @@
+---
+title: "Introduction to Programming Languages"
+description: "A **programming language** is a **formal language** used to communicate instructions to a computer.
+
+It defines a **syntax** (structure) and **semantics** (meaning) for writing pro..."
+---
+
 # Introduction to Programming Languages
 
 A **programming language** is a **formal language** used to communicate instructions to a computer.

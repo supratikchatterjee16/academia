@@ -1,3 +1,11 @@
+---
+title: "The Twelve-Factor App"
+description: "## 1. **Codebase** — *One codebase tracked in version control, many deploys*
+
+* **Explanation**:
+  A twelve-factor app has a **single codebase** per app, stored in version control ..."
+---
+
 # The Twelve-Factor App
 
 ## 1. **Codebase** — *One codebase tracked in version control, many deploys*

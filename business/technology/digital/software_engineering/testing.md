@@ -1,3 +1,8 @@
+---
+title: "Testing Softwares"
+description: "In software development, testing is an essential phase that ensures the software meets its requirements and works as intended. There are numerous types of testing, each focusing on..."
+---
+
 # Testing Softwares
 
 In software development, testing is an essential phase that ensures the software meets its requirements and works as intended. There are numerous types of testing, each focusing on different aspects of the software. Here's a comprehensive list of software testing types:

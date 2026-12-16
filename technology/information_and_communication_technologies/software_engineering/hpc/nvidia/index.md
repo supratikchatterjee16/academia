@@ -1,3 +1,11 @@
+---
+title: "NVIDIA"
+description: "**NVIDIA Corporation** is an American multinational technology company headquartered in Santa Clara, California.
+It’s best known for:
+
+* **GPUs (Graphics Processing Units)** → powe..."
+---
+
 # NVIDIA
 
 **NVIDIA Corporation** is an American multinational technology company headquartered in Santa Clara, California.

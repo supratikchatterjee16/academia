@@ -1,3 +1,15 @@
+---
+title: "Scaled Agile Framework"
+description: "## People
+
+- Peter Drucker
+- Daniel H. Pink
+- Dean Leffingwell - Creator of SAFe
+- Edwards Deming - Project Management
+- Taiichi Ohno - Father of Toyota Production Systems
+- Mik Ke..."
+---
+
 # Scaled Agile Framework
 
 ## People

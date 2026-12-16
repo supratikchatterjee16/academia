@@ -1,3 +1,17 @@
+---
+title: "Statistics"
+description: "Art of learning from data. Our primary intention is to find the tendency of the graph.
+
+## Types
+
+1. Descriptive
+2. Inferential
+
+### Descriptive Statistics
+
+It provides summary sta..."
+---
+
 # Statistics
 
 Art of learning from data. Our primary intention is to find the tendency of the graph.

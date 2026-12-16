@@ -1,3 +1,8 @@
+---
+title: Agile Project Planning
+description: Guide to agile project planning techniques including sprint planning, iteration planning, and release planning strategies.
+---
+
 # Agile Project Planning - Sprint and Iteration Planning
 
 The following helps in release planning : 

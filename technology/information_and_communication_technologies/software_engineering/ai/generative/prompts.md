@@ -1,3 +1,15 @@
+---
+title: "GenAI Prompts"
+description: "## Types
+
+1. Open Ended
+    - Solves open ended questions
+2. Closed
+    - solves restricted information
+3. Conditional
+    - contextual to the current prompt(if user is feeling low..."
+---
+
 # GenAI Prompts
 
 ## Types

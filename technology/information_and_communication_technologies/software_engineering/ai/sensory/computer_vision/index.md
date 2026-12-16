@@ -1,3 +1,15 @@
+---
+title: "Computer Vision"
+description: "Major applications : 
+
+1. Snapchat and Instagram filters
+2. Optical Character Recognition
+    - License Plate Reading
+4. Self driving cars
+5. Sporting Analysis
+6. Facial Recognitio..."
+---
+
 # Computer Vision
 
 Major applications : 

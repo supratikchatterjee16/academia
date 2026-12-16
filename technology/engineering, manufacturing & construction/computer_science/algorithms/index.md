@@ -1,3 +1,8 @@
+---
+title: "Algorithms"
+description: "In maths and computer science, algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computat..."
+---
+
 # Algorithms
 
 In maths and computer science, algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation.

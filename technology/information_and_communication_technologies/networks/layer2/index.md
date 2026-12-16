@@ -1,3 +1,8 @@
+---
+title: "Data Link Layer(OSI Layer 2)"
+description: "The Data Link Layer is responsible for reliable node-to-node data transfer. It takes raw bits from the Physical Layer (Layer 1) and organizes them into frames, ensuring that data i..."
+---
+
 # Data Link Layer(OSI Layer 2)
 
 The Data Link Layer is responsible for reliable node-to-node data transfer. It takes raw bits from the Physical Layer (Layer 1) and organizes them into frames, ensuring that data is transferred error-free and in the correct order over a physical link between two directly connected nodes.

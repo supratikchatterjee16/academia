@@ -1,3 +1,13 @@
+---
+title: "SQLite vs Pandas comparison"
+description: "## Source
+
+https://www.thedataincubator.com/blog/2018/05/23/sqlite-vs-pandas-performance-benchmarks/
+
+## Main Information
+sqlite or memory-sqlite is faster for the following tasks:..."
+---
+
 # SQLite vs Pandas comparison
 
 ## Source

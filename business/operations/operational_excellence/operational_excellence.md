@@ -1,3 +1,8 @@
+---
+title: Operational Excellence
+description: Guide to operational excellence frameworks, cyclic improvement approaches, and achieving business excellence through strategic direction.
+---
+
 # Operational Excellence
 
 This is a cyclic approach to achieve business excellence :

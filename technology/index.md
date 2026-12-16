@@ -1,3 +1,8 @@
+---
+title: Technology
+description: Comprehensive guide to technology sectors including ICT, engineering, agriculture, and statistics with NAICS and ISCED classification frameworks.
+---
+
 # Technology
 
 Technology refers to the application of scientific knowledge and tools to solve practical problems and achieve specific goals. It encompasses a wide range of techniques, skills, methods, and processes used in the creation, development, and utilization of goods and services. Technology can be broadly categorized into different types, including information technology, communication technology, medical technology, and industrial technology, among others.

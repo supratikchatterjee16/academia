@@ -1,3 +1,9 @@
+---
+title: "Data Science"
+description: "Data science is the science of analysing and extracting information from large sets of data, which typically combines elements of statistics, maths, computing, and other subjects.
+..."
+---
+
 # Data Science
 
 Data science is the science of analysing and extracting information from large sets of data, which typically combines elements of statistics, maths, computing, and other subjects.

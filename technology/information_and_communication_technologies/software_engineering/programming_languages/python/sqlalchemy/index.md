@@ -1,3 +1,10 @@
+---
+title: "SQLAlchemy"
+description: "## 1. Introduction: What is an ORM?
+
+* **ORM (Object Relational Mapper)** is a programming technique that allows you to interact with a database using **objects and classes**, inst..."
+---
+
 # SQLAlchemy
 
 ## 1. Introduction: What is an ORM?

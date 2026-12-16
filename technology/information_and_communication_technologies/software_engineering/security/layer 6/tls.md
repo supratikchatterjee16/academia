@@ -1,3 +1,13 @@
+---
+title: "Transport Layer Security(TLS)"
+description: "The TLS handshake has **two main jobs**:
+
+1. **Authenticate** the server (and optionally client) with a certificate.
+2. **Agree** on a shared session key for encryption.
+
+That mean..."
+---
+
 # Transport Layer Security(TLS)
 
 The TLS handshake has **two main jobs**:

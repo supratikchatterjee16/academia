@@ -1,3 +1,8 @@
+---
+title: LEAN
+description: Comprehensive guide to LEAN management principles, continuous improvement methodologies, and waste reduction strategies.
+---
+
 # LEAN
 
 Lean management is a popular approach to run a company based on the concept of continuous improvement. In other words, it is an ongoing effort to refine products, services, or processes, which require “incremental” improvement over time in order to increase efficiency and quality.

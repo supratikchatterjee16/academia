@@ -1,3 +1,10 @@
+---
+title: "Packaging"
+description: "Programs in every programming language need a package manager, in order to manage external dependencies with versions and simplify compilation and structuring.
+
+As such, the packag..."
+---
+
 # Packaging
 
 Programs in every programming language need a package manager, in order to manage external dependencies with versions and simplify compilation and structuring.

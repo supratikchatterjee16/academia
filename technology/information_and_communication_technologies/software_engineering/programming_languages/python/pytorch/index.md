@@ -1,3 +1,10 @@
+---
+title: "PyTorch"
+description: "**PyTorch** is an open-source **machine learning framework** developed by **Meta AI (Facebook)** in 2016. It’s used for building and training neural networks with an emphasis on:
+
+..."
+---
+
 # PyTorch
 
 **PyTorch** is an open-source **machine learning framework** developed by **Meta AI (Facebook)** in 2016. It’s used for building and training neural networks with an emphasis on:

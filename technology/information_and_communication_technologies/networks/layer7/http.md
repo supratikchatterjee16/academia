@@ -1,3 +1,10 @@
+---
+title: "HTTP"
+description: "## 1. Introduction
+
+[**HTTP (Hypertext Transfer Protocol)**](./http.md) is a stateless, application-layer request/response protocol used for communication between clients, servers,..."
+---
+
 # HTTP
 
 ## 1. Introduction

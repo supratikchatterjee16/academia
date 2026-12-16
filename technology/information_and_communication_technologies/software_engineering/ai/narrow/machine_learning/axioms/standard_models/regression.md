@@ -1,3 +1,12 @@
+---
+title: "Regression"
+description: "Regression is the method of finding the 'best fit' line through *regressing to the normal* in a distribution of points.
+
+Regression analysis works by using the hypothesis :
+
+*h(x) ..."
+---
+
 # Regression
 
 Regression is the method of finding the 'best fit' line through *regressing to the normal* in a distribution of points.

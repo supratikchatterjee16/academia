@@ -1,3 +1,8 @@
+---
+title: "Audio Processing"
+description: "Sound is the physical phenomenon of vibrations traveling through a medium, creating pressure waves that we perceive with our ears. Audio is the electronic or digital representation..."
+---
+
 # Audio Processing
 
 Sound is the physical phenomenon of vibrations traveling through a medium, creating pressure waves that we perceive with our ears. Audio is the electronic or digital representation of sound that is captured, recorded, transmitted, or reproduced using technology. Therefore, all audio is a form of sound, but not all sound is audio.

@@ -1,3 +1,8 @@
+---
+title: Product Branding
+description: 100 essential terms and concepts for building effective product branding, identity, and market positioning.
+---
+
 # 100 terms to help with Branding
 
 1. Brand Identity: Create a unique and recognizable brand identity that represents your product.

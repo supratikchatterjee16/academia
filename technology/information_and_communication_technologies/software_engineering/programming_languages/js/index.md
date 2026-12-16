@@ -1,3 +1,8 @@
+---
+title: "JavaScript"
+description: "JavaScript (JS) is a **high-level, interpreted programming language** originally designed for adding interactivity to web pages. Today, it is a **multi-paradigm language** used acr..."
+---
+
 # JavaScript
 
 JavaScript (JS) is a **high-level, interpreted programming language** originally designed for adding interactivity to web pages. Today, it is a **multi-paradigm language** used across web development, backend services, mobile apps, and even desktop applications.

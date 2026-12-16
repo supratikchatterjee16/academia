@@ -1,3 +1,8 @@
+---
+title: Problem Solving
+description: Comprehensive guide to problem-solving methodologies, root cause analysis, and structured approaches to solving complex problems.
+---
+
 # Problem Solving
 
 ## Organizing

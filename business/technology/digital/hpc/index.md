@@ -1,3 +1,10 @@
+---
+title: "High Powered Computing"
+description: "Refer [Wikipedia](https://en.wikipedia.org/wiki/Parallel_computing)
+
+Frequency scaling was the dominant reason for improvements in computer performance from the mid-1980s until 200..."
+---
+
 # High Powered Computing
 
 Refer [Wikipedia](https://en.wikipedia.org/wiki/Parallel_computing)

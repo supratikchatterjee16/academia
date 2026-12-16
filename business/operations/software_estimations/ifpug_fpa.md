@@ -1,3 +1,14 @@
+---
+title: "IFPUG - FPA"
+description: "How do we estimate using IFPUG?
+
+1. Type of Count
+2. Identify Counting Scope and Application Boundary
+3. Count Data Function Point
+4. Count Trasnaction Function Point
+5. Determine ..."
+---
+
 # IFPUG - FPA
 
 How do we estimate using IFPUG?

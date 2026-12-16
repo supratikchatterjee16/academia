@@ -1,3 +1,12 @@
+---
+title: "Progressive Programming Language Exercises"
+description: "## Curriculum Philosophy
+
+The purpose of these exercises is not to teach language syntax in isolation.
+
+Each project should force the learner to encounter the constructs that are c..."
+---
+
 # Progressive Programming Language Exercises
 
 ## Curriculum Philosophy

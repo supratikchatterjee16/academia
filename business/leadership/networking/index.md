@@ -1,3 +1,8 @@
+---
+title: Networking
+description: Guide to professional networking strategies, relationship building, and leveraging connections for career and business growth.
+---
+
 # Networking
 
 "People need People"

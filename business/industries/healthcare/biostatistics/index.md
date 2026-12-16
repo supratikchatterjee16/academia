@@ -1,3 +1,8 @@
+---
+title: Biostatistics
+description: Comprehensive guide to biostatistics applications in drug development, clinical research, and healthcare data analysis.
+---
+
 Course is divided into 7 different sections :
 
 1. Drug development and discovery

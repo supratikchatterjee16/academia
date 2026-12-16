@@ -1,3 +1,8 @@
+---
+title: Systems Theory
+description: Comprehensive guide to systems thinking, systems engineering, and systems analysis for understanding complex systems and solving problems across disciplines.
+---
+
 # Systems Theory
 
 Systems theory is the interdisciplinary study of systems, i.e. cohesive groups of interrelated, interdependent components that can be natural or human-made. Every system has causal boundaries, is influenced by its context, defined by its structure, function and role, and expressed through its relations with other systems. A system is "more than the sum of its parts" by expressing synergy or emergent behavior.

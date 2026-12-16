@@ -1,3 +1,12 @@
+---
+title: "React JS"
+description: "Content from : LinkedIn
+
+This was created by Facebook(now Meta).
+
+ReactJS has a developer tool, which allows easy debugging and development."
+---
+
 # React JS
 
 Content from : LinkedIn

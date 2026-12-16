@@ -1,3 +1,8 @@
+---
+title: Software Development
+description: Comprehensive guide to software development processes, methodologies, and core activities including processes, tools, and best practices.
+---
+
 # Software development
 
 # Core activities

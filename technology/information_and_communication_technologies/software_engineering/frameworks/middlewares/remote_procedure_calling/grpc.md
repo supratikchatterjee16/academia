@@ -1,3 +1,10 @@
+---
+title: "Google RPC(gRPC)"
+description: "* **gRPC** stands for **Google Remote Procedure Call**.
+* It’s an **open-source RPC framework** developed by Google in 2015.
+* Built on top of **HTTP/2**, it allows efficient clien..."
+---
+
 # Google RPC(gRPC)
 
 * **gRPC** stands for **Google Remote Procedure Call**.

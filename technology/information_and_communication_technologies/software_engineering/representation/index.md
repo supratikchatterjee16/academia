@@ -1,3 +1,18 @@
+---
+title: "Representation of Software and related components"
+description: "## Technical
+
+### UML or Unified Modeling Language
+
+### OOAD or Object Oriented Analysis and Design
+
+### ER Diagrams
+
+### Petri Nets
+
+A Petri net, also known as a place/transition ..."
+---
+
 # Representation of Software and related components
 
 ## Technical

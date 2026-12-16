@@ -1,3 +1,11 @@
+---
+title: "Apache Kafka"
+description: "Apache Kafka is a **distributed event streaming platform** used for:
+
+- **Publish/subscribe messaging** (like a message bus).
+- **High-throughput event streaming** (millions of eve..."
+---
+
 # Apache Kafka
 
 Apache Kafka is a **distributed event streaming platform** used for:

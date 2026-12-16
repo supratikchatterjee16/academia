@@ -1,3 +1,8 @@
+---
+title: Marketing
+description: Comprehensive guide to marketing strategies, market research, digital marketing, product positioning, and customer relationship management.
+---
+
 # Marketing
 
 Marketing is a broad business function that involves activities aimed at promoting, selling, and delivering products or services to customers. It encompasses various strategies and tactics that organizations use to create awareness, generate demand, build relationships, and ultimately drive sales or achieve specific business goals.

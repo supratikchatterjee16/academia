@@ -1,3 +1,8 @@
+---
+title: "Amazon Web Services"
+description: "**Amazon Web Services (AWS)** is the world’s leading **cloud computing platform**, providing **on-demand IT resources** (compute, storage, networking, databases, AI, etc.) over the..."
+---
+
 # Amazon Web Services
 
 **Amazon Web Services (AWS)** is the world’s leading **cloud computing platform**, providing **on-demand IT resources** (compute, storage, networking, databases, AI, etc.) over the internet with **pay-as-you-go pricing**.

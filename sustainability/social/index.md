@@ -1,3 +1,8 @@
+---
+title: "Social Sustainability"
+description: "**Social sustainability** refers to the ability of a society or community to maintain and improve well-being, equity, and quality of life for **current and future generations**. It..."
+---
+
 # Social Sustainability
 
 **Social sustainability** refers to the ability of a society or community to maintain and improve well-being, equity, and quality of life for **current and future generations**. It focuses on the **human aspect of sustainability** — ensuring that people live in safe, fair, and inclusive communities.

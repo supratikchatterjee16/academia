@@ -1,3 +1,10 @@
+---
+title: "Software Engineering"
+description: "**Software Engineering** is the application of **engineering principles** to the design, development, maintenance, testing, and evaluation of software systems.
+
+It treats software ..."
+---
+
 # Software Engineering
 
 **Software Engineering** is the application of **engineering principles** to the design, development, maintenance, testing, and evaluation of software systems.

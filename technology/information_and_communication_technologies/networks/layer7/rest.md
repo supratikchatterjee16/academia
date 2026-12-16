@@ -1,3 +1,12 @@
+---
+title: "Representational State Transfer(REST)"
+description: "## 1. Introduction
+
+**REST**, short for **Representational State Transfer**, is an architectural style for distributed systems.
+
+It was introduced by Roy T. Fielding in his 2000 do..."
+---
+
 # Representational State Transfer(REST)
 
 ## 1. Introduction

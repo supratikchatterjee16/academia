@@ -1,3 +1,8 @@
+---
+title: Crop Farming
+description: Guide to crop farming processes, agricultural practices, and cultivation techniques for various crop types.
+---
+
 # Crop Farming
 
 ## Process

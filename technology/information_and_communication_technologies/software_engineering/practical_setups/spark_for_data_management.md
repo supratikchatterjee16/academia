@@ -1,3 +1,10 @@
+---
+title: "Apache Spark for Data Management"
+description: "Apache Spark is a framework that aims to provide a unified engine for large scale Data Analytics.
+
+This sits on top of cluster managers to be able to arrange data and provide the i..."
+---
+
 # Apache Spark for Data Management
 
 Apache Spark is a framework that aims to provide a unified engine for large scale Data Analytics.

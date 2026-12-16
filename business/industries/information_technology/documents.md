@@ -1,3 +1,19 @@
+---
+title: "Documents in IT"
+description: "List of documents in IT : 
+
+1. FRD/BRD
+2. TD
+3. SDD
+
+## Functional Requirements Document(FRD)
+
+1. Introduction
+    - describe purpose of document
+2. Background and Context
+    - Ba..."
+---
+
 # Documents in IT
 
 List of documents in IT : 

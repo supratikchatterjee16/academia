@@ -1,3 +1,13 @@
+---
+title: "Frameworks & Tools for Python to C/C++ Integration"
+description: "---
+
+## 1. **Python C API (Lowest-level, Official)**
+
+* **What it is:** Official API provided by CPython for writing C extensions.
+* **How it works:** Write C code that directly in..."
+---
+
 # Frameworks & Tools for Python to C/C++ Integration
 
 ---

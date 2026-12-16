@@ -1,3 +1,12 @@
+---
+title: "Packaging in Python"
+description: "## 1. Introduction
+
+Python packaging has evolved significantly over the years. Modern Python projects generally use:
+
+* `pyproject.toml` for project metadata and build configuratio..."
+---
+
 # Packaging in Python
 
 ## 1. Introduction

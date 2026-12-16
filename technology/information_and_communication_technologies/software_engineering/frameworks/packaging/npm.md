@@ -1,3 +1,11 @@
+---
+title: "NPM - Package Manager for NodeJS"
+description: "## 1. **What is npm?**
+
+* **npm** = **Node Package Manager**.
+* It is the **default package manager for Node.js**, used to install, share, and manage JavaScript/TypeScript librarie..."
+---
+
 # NPM - Package Manager for NodeJS
 
 ## 1. **What is npm?**

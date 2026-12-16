@@ -1,3 +1,14 @@
+---
+title: "Test Driven Development"
+description: "Has 3 phases :
+
+1. Red phase : Think about what to develop
+    - Think about behaviour
+    - Write the test cases
+2. Green Phase : How to make the tests pass
+    - Write just enoug..."
+---
+
 # Test Driven Development
 
 Has 3 phases :

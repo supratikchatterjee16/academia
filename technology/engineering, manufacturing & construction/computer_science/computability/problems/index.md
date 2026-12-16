@@ -1,3 +1,15 @@
+---
+title: "Problems - Computation"
+description: "A problem is a well-defined question that we want an algorithm to solve.
+
+It consists of:
+
+- Input: Some data or value(s)
+- Output: A required answer based on the input
+
+A problem ..."
+---
+
 # Problems - Computation
  
 A problem is a well-defined question that we want an algorithm to solve.

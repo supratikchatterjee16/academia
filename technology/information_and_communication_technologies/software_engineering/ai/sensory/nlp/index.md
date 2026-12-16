@@ -1,3 +1,10 @@
+---
+title: "Natural Language Processing"
+description: "Content from [Wikipedia](https://en.wikipedia.org/wiki/Natural_language_processing)
+
+Natural Language Processing is the set of processes governing how to program computers to proce..."
+---
+
 # Natural Language Processing
 
 Content from [Wikipedia](https://en.wikipedia.org/wiki/Natural_language_processing)

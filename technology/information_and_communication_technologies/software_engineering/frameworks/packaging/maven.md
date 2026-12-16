@@ -1,3 +1,10 @@
+---
+title: "Maven - Java Package Manager"
+description: "**Apache Maven** is a **build automation and project management tool** for Java (and other JVM languages).
+
+* It helps developers **compile, test, package, and deploy** application..."
+---
+
 # Maven - Java Package Manager
 
 **Apache Maven** is a **build automation and project management tool** for Java (and other JVM languages).

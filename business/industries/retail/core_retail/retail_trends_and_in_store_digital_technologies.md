@@ -1,3 +1,8 @@
+---
+title: Retail Trends and In-Store Digital Technologies
+description: Guide to retail trends, connected customer experiences, and digital technologies transforming in-store operations.
+---
+
 # Retail trends
 
 Parts :

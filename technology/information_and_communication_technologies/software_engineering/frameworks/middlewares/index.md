@@ -1,3 +1,8 @@
+---
+title: "Middleware softwares"
+description: "In **software engineering**, middleware is any software layer that sits **between the operating system/network and applications**, helping distributed systems communicate, integrat..."
+---
+
 # Middleware softwares
 
 In **software engineering**, middleware is any software layer that sits **between the operating system/network and applications**, helping distributed systems communicate, integrate, and function reliably.
