@@ -31,3 +31,7 @@ deploy: commit
 	git submodule update --recursive --remote; \
 	git commit -am "Submodule update"; \
 	git push origin master
+
+# Note: Long running
+build:
+	cd .parent; npm i; npm run docs:build

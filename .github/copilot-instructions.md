@@ -26,13 +26,18 @@ Follow this process for all tasks:
 > **Note:** Compact conversations whenever possible using the checkpoint method.
 
 ### Automation
+
 A `Makefile` automates committing and deploying:
+
 ```bash
 # Create a commit with a message
 make commit MSG="<commit message>"
 
 # Push to parent repository
 make deploy
+
+# Build locally and check for build issues. IMPORTANT: Long running
+make build
 ```
 
 ### Key Folders
