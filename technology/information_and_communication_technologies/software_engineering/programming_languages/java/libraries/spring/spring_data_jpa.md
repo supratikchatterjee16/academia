@@ -1,8 +1,6 @@
 ---
 title: "Spring JPA / Spring Data JPA"
-description: "> **Scope:** A structured reference for Jakarta Persistence (JPA), Spring Data JPA, Spring transactions, and commonly encountered Hibernate extensions.
->
-> **Modern package note:**..."
+description: A structured reference for Jakarta Persistence (JPA), Spring Data JPA, Spring transactions, and commonly encountered Hibernate extensions.
 ---
 
 # Spring JPA / Spring Data JPA

@@ -1,6 +1,6 @@
 ---
 title: "Networks"
-description: "In **Information Technology (IT)**, **networks** are defined as:
+description: "Fundamental of Computer Networks"
 
 ---
 
