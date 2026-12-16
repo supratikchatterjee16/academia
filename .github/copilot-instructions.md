@@ -33,8 +33,8 @@ A `Makefile` automates committing and deploying:
 # Create a commit with a message
 make commit MSG="<commit message>"
 
-# Push to parent repository
-make deploy
+# Push to parent repository with a commit
+make deploy MSG="<commit message"
 
 # Build locally and check for build issues. IMPORTANT: Long running
 make build
